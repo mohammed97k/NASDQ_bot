@@ -1,6 +1,6 @@
 {
   "NASDAQ": {
-    "cntTotal": 1,
+    "cntTotal": 0,
     "cntTP1": 0,
     "cntTP2": 0,
     "cntTP3": 0,
@@ -25,49 +25,49 @@
       null,
       null,
       null,
-      27536.8
+      null
     ],
     "aSL": [
       null,
       null,
       null,
       null,
-      27584.7826157171
+      null
     ],
     "aAnc": [
       null,
       null,
       null,
       null,
-      27557.3
+      null
     ],
     "aT1": [
       null,
       null,
       null,
       null,
-      27436.8
+      null
     ],
     "aT2": [
       null,
       null,
       null,
       null,
-      27336.8
+      null
     ],
     "aT3": [
       null,
       null,
       null,
       null,
-      27236.8
+      null
     ],
     "aRk": [
       null,
       null,
       null,
       null,
-      47.982615717101
+      null
     ],
     "aH1": [
       false,
@@ -88,7 +88,7 @@
       0,
       0,
       0,
-      1
+      0
     ],
     "aWn": [
       0,
@@ -102,7 +102,7 @@
       "",
       "",
       "",
-      "04:58 PM"
+      ""
     ],
     "aLastT": [
       null,
@@ -123,14 +123,14 @@
       false,
       false,
       false,
-      true
+      false
     ],
     "aPendT": [
       null,
       null,
       null,
       null,
-      "2026-12-22T13:58:28.967322+00:00"
+      null
     ],
     "_v": 2
   },
