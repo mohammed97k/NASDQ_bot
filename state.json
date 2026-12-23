@@ -135,7 +135,7 @@
     "_v": 2
   },
   "DOW": {
-    "cntTotal": 1,
+    "cntTotal": 0,
     "cntTP1": 0,
     "cntTP2": 0,
     "cntTP3": 0,
@@ -151,56 +151,56 @@
     "aLong": [
       false,
       false,
-      true,
+      false,
       false,
       false
     ],
     "aE": [
       null,
       null,
-      49891.0,
+      null,
       null,
       null
     ],
     "aSL": [
       null,
       null,
-      49828.56881863574,
+      null,
       null,
       null
     ],
     "aAnc": [
       null,
       null,
-      49861.5,
+      null,
       null,
       null
     ],
     "aT1": [
       null,
       null,
-      49991.0,
+      null,
       null,
       null
     ],
     "aT2": [
       null,
       null,
-      50091.0,
+      null,
       null,
       null
     ],
     "aT3": [
       null,
       null,
-      50191.0,
+      null,
       null,
       null
     ],
     "aRk": [
       null,
       null,
-      62.431181364263466,
+      null,
       null,
       null
     ],
@@ -221,7 +221,7 @@
     "aTr": [
       0,
       0,
-      1,
+      0,
       0,
       0
     ],
@@ -235,7 +235,7 @@
     "aTim": [
       "",
       "",
-      "07:09 PM",
+      "",
       "",
       ""
     ],
@@ -256,14 +256,14 @@
     "aPend": [
       false,
       false,
-      true,
+      false,
       false,
       false
     ],
     "aPendT": [
       null,
       null,
-      "2026-12-23T16:09:49.442531+00:00",
+      null,
       null,
       null
     ],
